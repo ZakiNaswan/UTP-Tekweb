@@ -11,9 +11,9 @@
                 </div>
 
                 <ul class="nav col-md-6 justify-content-end list-unstyled d-flex mb-0">
-                    <li class="ms-3"><a class="text-light hover-white" href="https://www.instagram.com/maroon.labkom/"><i class="bi bi-instagram fs-5"></i></a></li>
-                    <li class="ms-3"><a class="text-light hover-white" href="https://www.youtube.com/@MaroonLabkom"><i class="bi bi-youtube fs-5"></i></a></li>
-                    <li class="ms-3"><a class="text-light hover-white" href="https://github.com/ZakiNaswan/UTP-Tekweb"><i class="bi bi-github fs-5"></i></a></li>
+                    <li class="ms-3"><a class="text-light hover-white" href="https://www.instagram.com/maroon.labkom/" target="_blank"><i class="bi bi-instagram fs-5"></i></a></li>
+                    <li class="ms-3"><a class="text-light hover-white" href="https://www.youtube.com/@MaroonLabkom" target="_blank"><i class="bi bi-youtube fs-5"></i></a></li>
+                    <li class="ms-3"><a class="text-light hover-white" href="https://github.com/ZakiNaswan/UTP-Tekweb" target="_blank"><i class="bi bi-github fs-5"></i></a></li>
                 </ul>
             </div>
         </div>
